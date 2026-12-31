@@ -4,6 +4,48 @@ Log of paper additions from each scheduled run. Newest first.
 
 ---
 
+## 2026-12-31
+
+20 new papers (12 Security, 8 Optimization).
+
+**Security**
+- Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models (2611.36401)
+- Asynchronous Agentic Poisoning (2612.06851)
+- Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents (2612.07857)
+- One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents (2612.13381)
+- MemCtrl: Do users have control over their agent's memory? (2612.16892)
+- Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems (2612.28144)
+- Learning to Resist Poisoned Memories: An Empirical Analysis (2612.30670)
+- Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents (2612.39085)
+- SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents (2612.40302)
+- Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory (2612.40629)
+- Decomposing the Residue of Deletion Requests in Agent Memory (2612.41075)
+- MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory (2612.46914)
+
+**Optimization**
+- FlashMEM: Bridging Agent Memory and Efficient LLM Inference (2612.11982)
+- Living, Governed Agent Memory in PostgreSQL (post-graph-rag) (2612.14093)
+- Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory (2612.21580)
+- AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory (2612.33038)
+- Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents (2612.34056)
+- RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory (2612.34253)
+- Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents (2612.41935)
+- SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory (2612.44151)
+
+Source: arXiv search sorted by announcement date ("agent memory", "agentic memory", "memory poisoning"). No daily
+run was recorded between 2026-11-28 and 2026-12-30, so this run covered the backlog since 2026-11-26 rather than only
+the last 3 days. All 20 were verified on their abstract pages. Coverage of the gap is partial: only three queries
+were run, and each result page was truncated at about 40 of 50 entries. Skipped as off-scope or borderline:
+StreamEvolve (2612.46088; video agent capability), Zeta (2612.45476; database engine), QCover (2612.44536; KB
+completion), ProvGauge (2612.43880; evaluation auditing), BranchMem (2612.35121) and SnapWeave (2612.30388) (DB/VM
+paging infrastructure), ADMIT (2612.18217; answer reliability), Self-Persisting Prompt Injection (2612.36131;
+KV-cache staleness, not agent memory), MASRange (2612.45723; cross-agent attacks in general), Merge Without Measure
+(2612.15556), CertMem (2612.24625), BoRSI (2612.24958), and several benchmark/HCI/domain papers.
+
+Note: summary email NOT sent; scripts/send_email.py failed at SMTP AUTH (SMTPServerDisconnected: Connection
+unexpectedly closed), same failure as every attempt since 2026-11-09. Check credentials in
+~/.config/agentic-paper-search/email.env.
+
 ## 2026-11-27
 
 4 new papers (0 Security, 4 Optimization).

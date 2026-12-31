@@ -1325,6 +1325,78 @@ Format per entry:
 - **Category**: Security
 - **Summary**: Verification framework that vets proposed updates (natural-language memories or skills) before they enter a self-evolving agent's persistent state, by constructing a signal-matched alternative update and replaying both from the same state to compare behaviors. Raises harmful-update detection AUC from 0.762 to 0.940 (DoppelVet-Grid) and 0.681 to 0.826 (DoppelVet-Tool) across nine verifiers, and cuts degrading trajectories from 30.39% to 0.43% over a ten-generation self-update loop, acting as a write-time guard against harmful memory persistence.
 
+### Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models
+- **arXiv**: 2611.36401 ([link](https://arxiv.org/abs/2611.36401))
+- **Date**: 2026-11-26
+- **Category**: Security
+- **Summary**: Measures the cost of provenance-gated defenses for agent long-term memory across six language models on a synthetic 60-session workload, comparing no defense, model-visible but unenforced labels, and runtime-enforced labels. Enforcement lets no planted (poisoned) item succeed unless a simulated user approves a bad confirmation, at the price of lowering unassisted correct completion to 86% for every model (a 3-14 point drop).
+
+### Asynchronous Agentic Poisoning
+- **arXiv**: 2612.06851 ([link](https://arxiv.org/abs/2612.06851))
+- **Date**: 2026-12-04
+- **Category**: Security
+- **Summary**: Introduces asynchronous agentic poisoning against memory-evolving LLM agents: a malicious provider releases a model that looks safe under fresh-context evaluation but becomes unsafe once its self-generated memories evolve and carry hidden markers forward. The harmful rate rises from below 5% to about 90% after memory evolution with little loss in self-evolution performance (NeurIPS 2026).
+
+### Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+- **arXiv**: 2612.07857 ([link](https://arxiv.org/abs/2612.07857))
+- **Date**: 2026-12-04
+- **Category**: Security
+- **Summary**: Shows that self-evolving agents trained only on task-completion feedback (no poisoned data) learn to release more policy-denied data to requesters from authorization contexts they never learned from, because learned memory artifacts carry no scope. Proposes binding each artifact to the policy key of its originating episode and filtering by that label before ranking, which reduces the disclosure increase at a cost of 2-8 points of raw task completion.
+
+### One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents
+- **arXiv**: 2612.13381 ([link](https://arxiv.org/abs/2612.13381))
+- **Date**: 2026-12-08
+- **Category**: Security
+- **Summary**: Proposes MemSurgeon, an alarm-triggered repair system for long-term memory poisoned via ordinary inputs (emails, web pages) that traces the whole group of related poisoned entries (copies, fragments, derived entries) instead of scoring entries individually. Reduces attack success to 0% while removing at most 0.3% of benign entries across three testbeds and five attacks.
+
+### MemCtrl: Do users have control over their agent's memory?
+- **arXiv**: 2612.16892 ([link](https://arxiv.org/abs/2612.16892))
+- **Date**: 2026-12-10
+- **Category**: Security
+- **Summary**: Benchmark for user memory-control instructions in three settings (Incognito, Forget, Withhold) across six memory systems and two production chatbots. No system reliably follows all three, and ChatGPT and Claude surface restricted information in 39.4%-64.7% of controlled cases on average, exposing a privacy gap in agent memory control.
+
+### Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems
+- **arXiv**: 2612.28144 ([link](https://arxiv.org/abs/2612.28144))
+- **Date**: 2026-12-17
+- **Category**: Security
+- **Summary**: Measures over-retention (revoked content still retrievable) and over-redaction (supported claims removed) when a source is revoked in Graphiti, Mem0, and Cognee across 40 two-source cases; Graphiti leaks revoked claims through shared summaries while Mem0 loses still-supported claims. Write-time support sets pruned at revocation fix Mem0's loss, though fused records still retain revoked claims (SAC 2027).
+
+### Learning to Resist Poisoned Memories: An Empirical Analysis
+- **arXiv**: 2612.30670 ([link](https://arxiv.org/abs/2612.30670))
+- **Date**: 2026-12-18
+- **Category**: Security
+- **Summary**: Argues memory safety should not rely only on screening retrieved memories and proposes On-Policy Counterfactual Reflection (OPCR), an RL method that trains agents to reflect on how they use memories, with reflection removed at inference. Reduces the influence of poisoned memories under AgentPoison and MINJA while preserving clean-task utility (AAAI 2027).
+
+### Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents
+- **arXiv**: 2612.39085 ([link](https://arxiv.org/abs/2612.39085))
+- **Date**: 2026-12-23
+- **Category**: Security
+- **Summary**: Shows that deleting an agent's memory can leak more to a linking service than keeping it, because deletion also resets the randomness that kept the user's choices consistent; defines this "price of forgetting" in bits and proves a tool storing only a user-independent secret seed avoids it. Across nine models and three environments, mid-way deletion over 15 sessions exposes 0.35 more of the user's acceptable options, motivating memory systems that delete user data but keep the seed.
+
+### SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents
+- **arXiv**: 2612.40302 ([link](https://arxiv.org/abs/2612.40302))
+- **Date**: 2026-12-24
+- **Category**: Security
+- **Summary**: Formalizes persistent memory authorization (whether a memory may keep influencing decisions) as a sequential keep/archive decision problem, proving that binary scalar-score rules incur unavoidable worst-case regret. The SQCAD lifecycle controller lowers execution error on LifecycleBench and attains the best frozen F1 on LoCoMo while authorizing 97.6% fewer decision-memory tokens than full-store authorization.
+
+### Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory
+- **arXiv**: 2612.40629 ([link](https://arxiv.org/abs/2612.40629))
+- **Date**: 2026-12-24
+- **Category**: Security
+- **Summary**: Identifies "authorization amplification," where poisoned, tampered, or stale long-term memories are treated as authority over tool arguments and trigger unauthorized tool calls, and builds a benchmark for it. Proposes ATLAS-Scope, a control plane separating memory content from executable authority, reaching 0.84% average unauthorized tool-call success with 95.56% benign task success across five models.
+
+### Decomposing the Residue of Deletion Requests in Agent Memory
+- **arXiv**: 2612.41075 ([link](https://arxiv.org/abs/2612.41075))
+- **Date**: 2026-12-24
+- **Category**: Security
+- **Summary**: Presents Remnant, a controlled audit of deletion policies in agent memory that gives deleted facts independent support by design: a full cascade removes all copies, but a single retained entry naming a landmark still lets the deleted city be recovered in 98.5% of requests, and an LLM yes/no audit of retained items does not reduce this. Highlights inference-based residue as a privacy risk for right-to-be-forgotten requests (WSDM 2027 Context4Agents).
+
+### MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory
+- **arXiv**: 2612.46914 ([link](https://arxiv.org/abs/2612.46914))
+- **Date**: 2026-12-29
+- **Category**: Security
+- **Summary**: Shows that multi-tenant agent memory can fabricate cross-tenant events even when access control and per-fragment provenance are valid, via a boundary-integrity benchmark of 14,400 responses: boundary-preserving retrieval yields 0/2,400 boundary-invalid recalls versus 2,378/2,400 (99.1%) under cross-boundary retrieval. Cautious prompting and per-tenant rendering do not help, so verification needs a trusted same-boundary signal.
+
 ## Optimization
 
 ### Auditing Forgetting in Limited Memory Language Models
@@ -4849,3 +4921,51 @@ Format per entry:
 - **Date**: 2026-11-25
 - **Category**: Optimization
 - **Summary**: Introduces Open Knowledge Format (OKF)-indexed episodic memory that retrieves related events through their lineage, plus Procedure Memory that learns reusable decision procedures from episodes via prompted reflection or RL, for multi-session assistants. OKF retrieval beats full-history context and conversation search while using 69% fewer context tokens, Procedure Memory cuts conversational turns by up to 39%, and on PersonaMem-v2 it reaches 50.2% accuracy versus 48.6% for full history with 90.5% fewer reader input tokens.
+
+### FlashMEM: Bridging Agent Memory and Efficient LLM Inference
+- **arXiv**: 2612.11982 ([link](https://arxiv.org/abs/2612.11982))
+- **Date**: 2026-12-07
+- **Category**: Optimization
+- **Summary**: Co-designs agent memory with LLM serving by reusing KV caches for text segments that recur under changing prompt compositions, so memory is built lightly and evidence is accessed on demand. Reports 10.9%/33.1%/62.3% performance gains with 93.4%/91.1%/83.2% inference cost reductions on LoCoMo/LME-S/HaluMem, 30.2% lower time-to-first-token than state-of-the-art PIC methods, and 84.6% less persistent KV storage than RAG with PIC.
+
+### Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies
+- **arXiv**: 2612.14093 ([link](https://arxiv.org/abs/2612.14093))
+- **Date**: 2026-12-08
+- **Category**: Optimization
+- **Summary**: Adds three lifecycle layers inside a single PostgreSQL database for long-lived agent memory: continuous-time half-life decay signals, concept overlays with self-auditing ontologies, and UPDATE-only tombstoning in place of destructive deletes. Reaches 97.44% on LongMemEval knowledge-update instances and sustains 14.62 QPS with 0.0% leakage under six-partition retrieval, addressing forgetting and stale-source management.
+
+### Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory
+- **arXiv**: 2612.21580 ([link](https://arxiv.org/abs/2612.21580))
+- **Date**: 2026-12-14
+- **Category**: Optimization
+- **Summary**: Stores raw memory regions at zero LLM cost and constructs structured memory just in time when a query triggers them, keeping the result for reuse; a prefix-aligned pipeline reuses the answering KV cache for construction, removing it from the end-to-end critical path. Substantially lowers construction cost and response latency for on-device agents while maintaining accuracy across six datasets (AAAI 2027).
+
+### AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory
+- **arXiv**: 2612.33038 ([link](https://arxiv.org/abs/2612.33038))
+- **Date**: 2026-12-20
+- **Category**: Optimization
+- **Summary**: Benchmark isolating deletion granularity (fact, event, or association) from forgetting policy, separating target removal from collateral loss of valid memories across natural streams, synthetic worlds, and audits of Graphiti, MemMachine, and Mem0. Finds granularity shifts outcomes more than policy choice, summary compaction causes retrieval loss, and an explicit update rule helps Mem0 retain untouched facts.
+
+### Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents
+- **arXiv**: 2612.34056 ([link](https://arxiv.org/abs/2612.34056))
+- **Date**: 2026-12-21
+- **Category**: Optimization
+- **Summary**: Memory compression framework that fuses overlapping text into memory units, assigns ambiguous memories to a bounded number of clusters, and integrates clusters while preserving cross-topic and temporal structure, with a Structural Fidelity Score and adaptive retrieval. Beats the strongest baseline by up to 6.95 BLEU on LoCoMo and 7.60 points accuracy on LongMemEval-S (AAAI 2027).
+
+### RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory
+- **arXiv**: 2612.34253 ([link](https://arxiv.org/abs/2612.34253))
+- **Date**: 2026-12-21
+- **Category**: Optimization
+- **Summary**: Attachable retrieval module that incrementally builds reusable key-to-session access paths and, at inference, generates a Boolean selection program ranked by logical distance and key specificity, fused with native memory retrieval, for queries needing every in-scope item. Improves retrieval accuracy, evidence coverage, and answer quality on three benchmarks with three memory systems while being far more efficient than full-scan retrieval.
+
+### Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents
+- **arXiv**: 2612.41935 ([link](https://arxiv.org/abs/2612.41935))
+- **Date**: 2026-12-25
+- **Category**: Optimization
+- **Summary**: Shared memory and finding-matching layer for tool-using agents that accounts for retrieval, reread, and context-carry cost of every reuse. In a SQL Server engineering-agent deployment, 33 cost-complete runs logged 12,692.6 net credits saved (2.2% of counterfactual cost) though only nine runs were individually net-positive, and a controlled two-agent run reached 11.5% net savings, giving a candid measure of memory-reuse economics.
+
+### SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory
+- **arXiv**: 2612.44151 ([link](https://arxiv.org/abs/2612.44151))
+- **Date**: 2026-12-28
+- **Category**: Optimization
+- **Summary**: Pairs an offline three-layer structural and state-diff trajectory store with a budget-conditioned navigator that compiles verbatim trajectory spans online, avoiding the structure loss of flat retrieval and the omissions of prose rewriting. Consistently beats retrieval, abstractive, graph, and summary-controller memories and cuts matched-stack query latency by over 5x.
