@@ -1397,6 +1397,30 @@ Format per entry:
 - **Category**: Security
 - **Summary**: Shows that multi-tenant agent memory can fabricate cross-tenant events even when access control and per-fragment provenance are valid, via a boundary-integrity benchmark of 14,400 responses: boundary-preserving retrieval yields 0/2,400 boundary-invalid recalls versus 2,378/2,400 (99.1%) under cross-boundary retrieval. Cautious prompting and per-tenant rendering do not help, so verification needs a trusted same-boundary signal.
 
+### Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory
+- **arXiv**: 2612.40465 ([link](https://arxiv.org/abs/2612.40465))
+- **Date**: 2026-12-24
+- **Category**: Security
+- **Summary**: Introduces a benchmark (60 synthetic personas, 491 facts, 72 lifecycle events) that checks whether agent memory is authorized to keep what it stores, not just whether it remembers. Across nine models, default ingestion into Mem0 leaves stores 37-57 points less privacy-compliant than replayed explicit decisions, and expired memories escape later deletion requests while remaining readable by id.
+
+### TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory
+- **arXiv**: 2612.45072 ([link](https://arxiv.org/abs/2612.45072))
+- **Date**: 2026-12-28
+- **Category**: Security
+- **Summary**: Proposes a targeted poisoning attack on dynamic graph memory (evaluated on Graphiti) that survives memory updates and defenses by combining implicit relationship reasoning chains, rewriting of key supporting nodes, and text support triple units. Requires only ordinary user injection and achieves the highest post-defense attack success rate in all six dataset-defense settings, up to 68.7% relatively above three prior methods.
+
+### MemResidue: Measuring Risk Propagation in Evolving Agent Memory
+- **arXiv**: 2612.47006 ([link](https://arxiv.org/abs/2612.47006))
+- **Date**: 2026-12-29
+- **Category**: Security
+- **Summary**: Defines "memory residue", source-related risk that persistent agent memory retains even when the current outcome is safe, and measures it with a three-task test over Answer and Execution tracks (18 models, 191 cases). Retaining a generated memory carrier raises second-generation residue by 12.2 and 5.8 points; A-MEM, A-MemGuard, and Mem0 are also evaluated (accepted at ICLR 2027).
+
+### Multi-Hop Memory Propagation Attacks in Multi-Agent Systems
+- **arXiv**: 2612.47304 ([link](https://arxiv.org/abs/2612.47304))
+- **Date**: 2026-12-29
+- **Category**: Security
+- **Summary**: Introduces MemProp, a single-shot attack in which one optimized prompt injection propagates across cooperating agents into a target agent's persistent memory, bypassing safety monitors, and stays dormant until an attacker-defined trigger. Succeeds across scenarios, topologies, propagation distances, and guardrails, and transfers zero-shot across systems built on different LLMs.
+
 ## Optimization
 
 ### Auditing Forgetting in Limited Memory Language Models
@@ -4969,3 +4993,51 @@ Format per entry:
 - **Date**: 2026-12-28
 - **Category**: Optimization
 - **Summary**: Pairs an offline three-layer structural and state-diff trajectory store with a budget-conditioned navigator that compiles verbatim trajectory spans online, avoiding the structure loss of flat retrieval and the omissions of prose rewriting. Consistently beats retrieval, abstractive, graph, and summary-controller memories and cuts matched-stack query latency by over 5x.
+
+### Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments
+- **arXiv**: 2611.37136 ([link](https://arxiv.org/abs/2611.37136))
+- **Date**: 2026-11-27
+- **Category**: Optimization
+- **Summary**: Introduces R²-MobileMemory, an executable benchmark of 513 tasks across ten year-long bilingual mobile worlds that separates persistent memory from current app state to test when agents should recall, recheck, or combine both. Memory and app search are complementary (Qwen3.8-Max success rises from 29.2% to 56.3% when combined), simple dense retrieval matches far costlier LLM-based memory backends, and the best backends recover only about half of required historical records.
+
+### One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents
+- **arXiv**: 2612.10320 ([link](https://arxiv.org/abs/2612.10320))
+- **Date**: 2026-12-07
+- **Category**: Optimization
+- **Summary**: Observes that memory transformations (consolidation, augmentation, relational structuring) each help some queries and hurt others, and proposes MemRx, a router that picks among raw and transformed memory views per query via probe-conditioned routing and dual-level utility supervision, running a single LLM call on the selected view. Gains up to 1.85 average F1 over the strongest fixed transformation on LoCoMo, also evaluated on PerLTQA (v2 revised 2026-12-28 with a new title).
+
+### SOLM: Self-Organizing Lattice Memory for LLM Agents
+- **arXiv**: 2612.34169 ([link](https://arxiv.org/abs/2612.34169))
+- **Date**: 2026-12-21
+- **Category**: Optimization
+- **Summary**: Targets the LLM-call cost of memory construction in A-Mem/MemTree/Zep-style systems by building memory structure from embeddings alone (zero LLM calls during structuring), with cross-branch "weak links" to counter aggregation dilution. Reaches 76.0% on LongMemEval-S, a 13.8% relative gain over a flat similarity baseline.
+
+### Which Memories Should a Dialogue Agent Use? Utility-Based Access to Long-Term Memory
+- **arXiv**: 2612.43628 ([link](https://arxiv.org/abs/2612.43628))
+- **Date**: 2026-12-27
+- **Category**: Optimization
+- **Summary**: Proposes GATE, a training-free inference-time policy that ranks candidate memories by Persistence, Benefit, and Cost rather than pure embedding similarity. Improves LLM-judge scores by 10.95 and 2.6 points on LoCoMo and LongMemEval over a same-store similarity baseline, and by 16.4 points on A-Mem's candidate pool without retraining (accepted at EACL 2027).
+
+### InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory
+- **arXiv**: 2612.44183 ([link](https://arxiv.org/abs/2612.44183))
+- **Date**: 2026-12-28
+- **Category**: Optimization
+- **Summary**: Builds a long-term multimodal agent memory that treats stored images as addressable evidence under a calibrated token budget, with a Locator subagent mapping named items to stored images and a Zoomer subagent cropping the needed region. Scores 89.0 exact match and 79.8 judged accuracy on MemEye, 7.5 and 7.2 points above the best of eight baselines.
+
+### Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting
+- **arXiv**: 2612.44150 ([link](https://arxiv.org/abs/2612.44150))
+- **Date**: 2026-12-28
+- **Category**: Optimization
+- **Summary**: Introduces MEMFORGET, a benchmark for selective forgetting in personalized agents covering temporal updating, revoked preferences, user-driven privacy erasure, value-aware discrimination, and localized targeted forgetting. Across six long-term memory agents and five full-context LLMs, no system satisfies all constraints and agents achieve only 2-15% target forgetting, with privacy-erasure accuracy differing by up to 52 points between direct and indirect probes.
+
+### The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems
+- **arXiv**: 2612.46553 ([link](https://arxiv.org/abs/2612.46553))
+- **Date**: 2026-12-29
+- **Category**: Optimization
+- **Summary**: Studies what a declared schema must provide for write-time reconciliation in a key-value agent memory layer (Vayl) using three real extractors over 22,266 calls. Declaring slots by name alone is worse than no schema for lists, while adding aliases and marking list slots cuts lost valid items to 0-1.7%, so schemas must state multiplicity, not only names.
+
+### SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory
+- **arXiv**: 2612.47959 ([link](https://arxiv.org/abs/2612.47959))
+- **Date**: 2026-12-30
+- **Category**: Optimization
+- **Summary**: Builds semantic and structural conversational memory from shared learned sparse representations without any LLM calls, retrieving evidence under a budget. Beats state-of-the-art memory methods on LoCoMo and BEAM 100K (+9.4% evidence recall, +5.3% answer quality on average), matches them on LongMemEval, and constructs memory 150-3,600x faster than LLM-based methods.

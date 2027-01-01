@@ -4,6 +4,39 @@ Log of paper additions from each scheduled run. Newest first.
 
 ---
 
+## 2027-01-01
+
+12 new papers (4 Security, 8 Optimization).
+
+**Security**
+- Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory (2612.40465)
+- TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory (2612.45072)
+- MemResidue: Measuring Risk Propagation in Evolving Agent Memory (2612.47006)
+- Multi-Hop Memory Propagation Attacks in Multi-Agent Systems (2612.47304)
+
+**Optimization**
+- Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments (2611.37136)
+- One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents (2612.10320)
+- SOLM: Self-Organizing Lattice Memory for LLM Agents (2612.34169)
+- Which Memories Should a Dialogue Agent Use? Utility-Based Access to Long-Term Memory (2612.43628)
+- InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory (2612.44183)
+- Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting (2612.44150)
+- The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems (2612.46553)
+- SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory (2612.47959)
+
+Source: arXiv search sorted by announcement date ("agent memory", "agentic memory", "memory poisoning",
+"long-term memory" agent, "memory injection", memory LLM agents compression, "memory management" LLM agent).
+All 12 verified on their abstract pages. Four were missed by the 2026-12-31 run's truncated result pages
+(2612.40465, 2612.34169, 2612.10320 v2, 2611.37136 v2). Skipped as off-scope: Placement, Not Variance (2612.47747;
+multi-agent contagion graph, memory only incidental), MemGist (2612.45943; model-internal memory tokens / KV cache),
+CAMP (2612.47318; GPU memory for multi-agent model compression), SKIM (2612.39037; embodied robot context
+selection), Bounded Memory Injection for VLA models (2612.46477), CineLong (2612.48799) and MICAR-bench
+(2612.48363) (the last three judged off-scope from title only; abstracts not fetched).
+
+Note: summary email NOT sent; scripts/send_email.py failed at SMTP AUTH (SMTPServerDisconnected: Connection
+unexpectedly closed), same failure as every attempt since 2026-11-09. Check credentials in
+~/.config/agentic-paper-search/email.env.
+
 ## 2026-12-31
 
 20 new papers (12 Security, 8 Optimization).
