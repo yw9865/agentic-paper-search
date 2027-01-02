@@ -4,6 +4,62 @@ Log of paper additions from each scheduled run. Newest first.
 
 ---
 
+## 2027-01-02
+
+33 new papers (2 Security, 31 Optimization).
+
+**Security**
+- Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory (2612.21492)
+- Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses (2612.41397)
+
+**Optimization**
+- MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization (2611.37442)
+- OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory (2611.41580)
+- Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge (2612.03541)
+- DUNE: Keeping Derived Memories Consistent with Changing Facts (2612.03740)
+- LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents (2612.04831)
+- Mem-∞: Test-time Evolving Memory Embedding Models (2612.05129)
+- Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool (2612.09750)
+- Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents (2612.10557)
+- GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents (2612.12439)
+- Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents (2612.12580)
+- Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents (2612.14626)
+- OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision (2612.14993)
+- SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents (2612.15525)
+- Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents (2612.18117)
+- MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management (2612.29028)
+- IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory (2612.30095)
+- MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates (2612.32931)
+- T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory (2612.34037)
+- TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval (2612.36145)
+- BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory (2612.36217)
+- Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers (2612.36815)
+- When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments (2612.38409)
+- Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss (2612.41406)
+- Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone (2612.43997)
+- LGMem: Lightweight Graph Memory for Long-Term Conversational Agents (2612.48131)
+- Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts (2612.48925)
+- Decision instability beyond retrieval metrics in consolidated agent memory (2612.49782)
+- LaMR: Latent Memory for Long-Horizon Recommendation Agents (2612.50101)
+- What Aggregate Accuracy Hides in Multimodal Agent Memory (2612.50504)
+- COAT: Co-Optimizing Agent Trajectory Retrieval (2612.50514)
+- SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents (2612.51000)
+
+Source: arXiv search sorted by announcement date ("agent memory", "agentic memory", "memory poisoning agent",
+"long-term memory" agent, memory LLM agents; 50 results each). All 33 verified on their abstract pages. Ten are
+from 2612.48xxx-2612.51xxx (Dec 30-31); the other 23 are backfill from the Nov 28 - Dec 30 gap that the 2026-12-31
+run covered only partially. SwiftMem (2612.15525) lists an Aug 2026 v1 date on its page despite its 2612 ID; recorded
+as shown. Skipped as off-scope or borderline: XTwin (2612.50241; agent runtime governance), Pesto (2612.42852; latent
+reasoning state, WIP), Lossless Is Not a Benchmark Score (2612.25039; plugin storage audit), LangState (2612.21429;
+correction-retention eval), QMemBench (2612.33267; e-commerce benchmark), Lambda Meta Genesis (2612.40671;
+self-programming framework), Experience Mirage (2612.45911; financial domain), TrustContrast (2612.50113),
+EviMap (2612.48915), FLEET (2612.48281), and KV-cache/serving papers (2612.49771, 2612.45137, 2612.44916,
+2612.47674).
+
+Note: summary email NOT sent; scripts/send_email.py failed at SMTP AUTH (SMTPServerDisconnected: Connection
+unexpectedly closed), same failure as every attempt since 2026-11-09. Check credentials in
+~/.config/agentic-paper-search/email.env.
+
 ## 2027-01-01
 
 12 new papers (4 Security, 8 Optimization).

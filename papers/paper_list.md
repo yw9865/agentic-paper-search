@@ -1421,6 +1421,18 @@ Format per entry:
 - **Category**: Security
 - **Summary**: Introduces MemProp, a single-shot attack in which one optimized prompt injection propagates across cooperating agents into a target agent's persistent memory, bypassing safety monitors, and stays dormant until an attacker-defined trigger. Succeeds across scenarios, topologies, propagation distances, and guardrails, and transfers zero-shot across systems built on different LLMs.
 
+### Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory
+- **arXiv**: 2612.21492 ([link](https://arxiv.org/abs/2612.21492))
+- **Date**: 2026-12-14
+- **Category**: Security
+- **Summary**: Frames forgetting a fact in agent memory as cutting every inference route that can re-derive it (a minimum hitting set), discovered black-box by an adversarial LLM probe. Greedy deletion by retrieval rank destroys a protected record on nearly one request in four while Uproot matches its erasure completeness with only one collateral loss, and native deletion on two graph backends left data reachable via raw queries (AAAI-27).
+
+### Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
+- **arXiv**: 2612.41397 ([link](https://arxiv.org/abs/2612.41397))
+- **Date**: 2026-12-24
+- **Category**: Security
+- **Summary**: Defines attacks in which two modified components from different carriers (skills, memory, MCP tools) each pass their own security review but jointly violate a security boundary, and presents the CrossCraft red-teaming framework. Attacks succeed in 50.8% of runs on a held-out model and both components evade state-of-the-art per-carrier detectors, exposing memory as one leg of composed harness attacks.
+
 ## Optimization
 
 ### Auditing Forgetting in Limited Memory Language Models
@@ -5041,3 +5053,189 @@ Format per entry:
 - **Date**: 2026-12-30
 - **Category**: Optimization
 - **Summary**: Builds semantic and structural conversational memory from shared learned sparse representations without any LLM calls, retrieving evidence under a budget. Beats state-of-the-art memory methods on LoCoMo and BEAM 100K (+9.4% evidence recall, +5.3% answer quality on average), matches them on LongMemEval, and constructs memory 150-3,600x faster than LLM-based methods.
+
+### MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization
+- **arXiv**: 2611.37442 ([link](https://arxiv.org/abs/2611.37442))
+- **Date**: 2026-11-27
+- **Category**: Optimization
+- **Summary**: Builds "Memory Tabs", semantically coherent chunks of raw interaction history each with a short retrieval index, by solving a combinatorial optimization with a 154M-parameter dual-pointer network and no LLM calls. Reports the best QA accuracy, MRR, and nDCG on LoCoMo and LongMemEval-S among compared baselines at lower construction cost.
+
+### OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory
+- **arXiv**: 2611.41580 ([link](https://arxiv.org/abs/2611.41580))
+- **Date**: 2026-11-30
+- **Category**: Optimization
+- **Summary**: A benchmark of multi-session dialogues interleaving images, audio, and video (6,655 QAs, 128K-1M token contexts) with LLM-judged retrieval metrics that put RAG and memory systems on one scale. Evaluates 13 pipelines and seven full-context models, finding that converting media to captions beats indexing raw media in every method supporting both.
+
+### Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge
+- **arXiv**: 2612.03541 ([link](https://arxiv.org/abs/2612.03541))
+- **Date**: 2026-12-02
+- **Category**: Optimization
+- **Summary**: Represents conversational knowledge as fact-level schema units in a memory graph built turn by turn, with hybrid lexical-semantic linking, LLM-based conflict verification, and multi-source retrieval. Reports effectiveness on LoCoMo and LongMemEval for structured, evolving long-term memory.
+
+### DUNE: Keeping Derived Memories Consistent with Changing Facts
+- **arXiv**: 2612.03740 ([link](https://arxiv.org/abs/2612.03740))
+- **Date**: 2026-12-02
+- **Category**: Optimization
+- **Summary**: Defines "derived memories" (conclusions that depend on stored facts), introduces DRM-bench (3,200 two-session scenarios), and proposes DUNE, which propagates source-fact updates over an evidence dependency graph. Reaches 84.8% source-update and 73.6% derived-update accuracy, targeting stale conclusions in long-horizon memory maintenance.
+
+### LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents
+- **arXiv**: 2612.04831 ([link](https://arxiv.org/abs/2612.04831))
+- **Date**: 2026-12-03
+- **Category**: Optimization
+- **Summary**: A single-binary Rust memory system whose write path uses no LLM and no learned embeddings, storing turns in an encrypted append-only log with explicit supersedes chains for conflicts. Reports 95.40% on LongMemEval-S, 92.86% on LoCoMo Cat 1-4, and 71.22% on BEAM 1M/10M subsets at minimal write cost.
+
+### Mem-∞: Test-time Evolving Memory Embedding Models
+- **arXiv**: 2612.05129 ([link](https://arxiv.org/abs/2612.05129))
+- **Date**: 2026-12-03
+- **Category**: Optimization
+- **Summary**: Proposes Mem-∞-1B/4B memory embedding models whose learned updater accumulates experience into an evolving state that reshapes the generator via low-rank coupling. Reports 95.0% on LoCoMo with naive RAG, 77.0% on BEAM-1M with agentic RAG, and 87.8% HaluMem-Medium correctness combined with EverOS.
+
+### Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool
+- **arXiv**: 2612.09750 ([link](https://arxiv.org/abs/2612.09750))
+- **Date**: 2026-12-06
+- **Category**: Optimization
+- **Summary**: Proposes REMMI, an agent that organizes relevant personal memory (photos, videos, emails) into events at question time and calls a hybrid retriever as a tool alongside its own search. On ATM-Bench Hard it raises multi-evidence QS from 32.8 to 49.8 and cuts tokens per QS point by about 30% (NeurIPS 2026 workshop).
+
+### Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents
+- **arXiv**: 2612.10557 ([link](https://arxiv.org/abs/2612.10557))
+- **Date**: 2026-12-07
+- **Category**: Optimization
+- **Summary**: Models when a stored user preference applies along setting, topic, target, and goal dimensions to gate preference-memory retrieval. On 756 CUPID instances, scene-guided retrieval reaches 60.24% precision and 56.78% F1 (+20.62 and +7.59 pp over raw memory) with the lowest cross-context mismatch rate (3.97%), at some recall cost.
+
+### GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents
+- **arXiv**: 2612.12439 ([link](https://arxiv.org/abs/2612.12439))
+- **Date**: 2026-12-08
+- **Category**: Optimization
+- **Summary**: A long-term memory system for small quantized LMs on IoT edge hubs using immutable raw logs, a bi-temporal state table, and state commits gated by calibrated first-token log-probability margins, with chunked prefill so foreground queries preempt background memory work. Beats lossy baselines on LongMemEval-S with Jetson AGX Orin foreground TTFT P95 of 637.1 ms (54.5-82.7% lower than blocking baselines).
+
+### Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents
+- **arXiv**: 2612.12580 ([link](https://arxiv.org/abs/2612.12580))
+- **Date**: 2026-12-08
+- **Category**: Optimization
+- **Summary**: Proposes SOMem, which jointly maintains memory schemas and versioned content under one policy in a three-tier memory hierarchy, trained with Schema-Conditioned Policy Optimization (SCOPO) that scores intermediate memory states. Reports the largest gains on contradiction resolution, summarization, and selective memory access.
+
+### Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents
+- **arXiv**: 2612.14626 ([link](https://arxiv.org/abs/2612.14626))
+- **Date**: 2026-12-09
+- **Category**: Optimization
+- **Summary**: Proposes MGTM, a two-level memory that splits the interaction stream into adjacent write units producing a parent summary and atomic child facts, retrieved via summary hits plus dense and BM25 search. Leads LLM-judge scores on textual and visual memory benchmarks while using at most 22.3% of the write-stage generative tokens of comparably accurate baselines.
+
+### OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision
+- **arXiv**: 2612.14993 ([link](https://arxiv.org/abs/2612.14993))
+- **Date**: 2026-12-09
+- **Category**: Optimization
+- **Summary**: Reformulates personalized memory construction as chunk-wise on-policy self-distillation with token-level supervision from a privileged constructor combining forward consistency analysis (create/update) and backward utility forecasting, plus online student replay for state drift. Claims to outperform retrieval-based methods and existing memory systems.
+
+### SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents
+- **arXiv**: 2612.15525 ([link](https://arxiv.org/abs/2612.15525))
+- **Date**: 2026-08-26 (as listed on the abstract page)
+- **Category**: Optimization
+- **Summary**: A token-efficient agent memory built on plain text files and three memory tools, with memory probing to guide retrieval decisions, tag-based query enhancement, and Adaptive Memory Subset Selection. Improves memory performance on two benchmarks while cutting token consumption by up to half versus existing tool-based memory systems.
+
+### Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents
+- **arXiv**: 2612.18117 ([link](https://arxiv.org/abs/2612.18117))
+- **Date**: 2026-12-11
+- **Category**: Optimization
+- **Summary**: A multimodal agent-memory benchmark (1,865 images, 85 PDFs, 314 videos; 1,163 trajectories, 1,269 QA pairs) spanning 11 retrieval, reasoning, and management tasks. Systems reach complete evidence in 70.0% of cases on average but answer only 40.7% of those correctly (AAAI-27).
+
+### MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management
+- **arXiv**: 2612.29028 ([link](https://arxiv.org/abs/2612.29028))
+- **Date**: 2026-12-17
+- **Category**: Optimization
+- **Summary**: Frames memory management as instance-conditioned policy routing: a learnable router picks a structured skill (writing, conflict, retrieval, fusion, answer policies) over a shared memory pipeline, trained from teacher demonstrations then GRPO. Reaches 0.450 macro-average on MemoryAgentBench, 17.5 pp above the strongest reproduced baseline.
+
+### IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory
+- **arXiv**: 2612.30095 ([link](https://arxiv.org/abs/2612.30095))
+- **Date**: 2026-12-18
+- **Category**: Optimization
+- **Summary**: Argues the bottleneck in conversational memory is dense cosine retrieval and replaces it with an IDF-weighted inverted index (Token Profile Table) needing no retrieval training, no indexing LLM calls, and no query-time GPU, backed by a length-robust exact-match margin proof. Beats the strongest prior memory system on LoCoMo and LongMemEval by up to +15.8 Recall@3 and +3.9 QA-F1.
+
+### MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates
+- **arXiv**: 2612.32931 ([link](https://arxiv.org/abs/2612.32931))
+- **Date**: 2026-12-20
+- **Category**: Optimization
+- **Summary**: A recurrent parametric memory that compresses session history into a fixed-size state decoded into a low-rank adapter, using projection subtraction along learned directions and a selective write gate. With Qwen3-8B on PERMA, PersonaMem-v2, and PrefEval it reaches 70.63% macro accuracy, 6.24 and 18.34 pp above the best parametric and textual baselines.
+
+### T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory
+- **arXiv**: 2612.34037 ([link](https://arxiv.org/abs/2612.34037))
+- **Date**: 2026-12-21
+- **Category**: Optimization
+- **Summary**: Maintains version chains recording whether a new fact confirms, coexists with, or supersedes an earlier one, and combines structured slot constraints with semantic retrieval plus a confidence signal so superseded facts are not returned. Reports up to 6.3% (LoCoMo) and 18.9% (LongMemEval-S) relative gains over the strongest baselines (AAAI 2027).
+
+### TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval
+- **arXiv**: 2612.36145 ([link](https://arxiv.org/abs/2612.36145))
+- **Date**: 2026-12-22
+- **Category**: Optimization
+- **Summary**: Preserves source interactions and indexes them with hierarchical Who/What/When/Where/Why/Extra tags so candidate admission, ranking, and context packing are explicit and inspectable. Reaches 84.62% QA accuracy on 325 LongMemEval-S-cleaned questions versus 76.62% (BM25), 74.46% (dense), and 81.85% (hybrid).
+
+### BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory
+- **arXiv**: 2612.36217 ([link](https://arxiv.org/abs/2612.36217))
+- **Date**: 2026-12-22
+- **Category**: Optimization
+- **Summary**: A memory layer that detects cross-topic conflicts at write time, independent of queries: an LLM compares each new fact to linked facts and deterministic code retires the loser and logs the decision. Detects 30/30 planted conflicts, answers 93.3% of contested questions, and scores 82% on a public long-conversation benchmark.
+
+### Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers
+- **arXiv**: 2612.36815 ([link](https://arxiv.org/abs/2612.36815))
+- **Date**: 2026-12-22
+- **Category**: Optimization
+- **Summary**: A tutorial (ICDE 2027) framing long-term memory for LLM agents as a polyglot database workload across five paradigms (knowledge graph, multi-model, spatiotemporal, probabilistic, streaming) and six memory tasks including consolidation, compression, forgetting, and retrieval.
+
+### When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments
+- **arXiv**: 2612.38409 ([link](https://arxiv.org/abs/2612.38409))
+- **Date**: 2026-12-23
+- **Category**: Optimization
+- **Summary**: Shows that a calibrated external memory card silently misleads agents under local environment drift, dropping accuracy on changed targets to 0/48 on both RuleArena panels across four model families. Proposes clause-bound triggers, scoped updates, and cards with explicit preconditions for selective memory adaptation.
+
+### Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
+- **arXiv**: 2612.41406 ([link](https://arxiv.org/abs/2612.41406))
+- **Date**: 2026-12-24
+- **Category**: Optimization
+- **Summary**: A "last-place" memory rule for coding agents: memory is used only after memory-free attempts fail, injecting one stored record into a clean context and keeping it only if tests pass, with a prepaid loss budget bounding harm. On MBPP+ the last attempt nets +0.461 solved functions per failure, and a budget of 5 caps maximum net loss at 4.0 versus 30.8 without one.
+
+### Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone
+- **arXiv**: 2612.43997 ([link](https://arxiv.org/abs/2612.43997))
+- **Date**: 2026-12-27
+- **Category**: Optimization
+- **Summary**: Proposes MemSP, where one LM plays a writer managing a token-budgeted memory, a proposer generating questions from raw conversation, and a solver answering from memory alone, all trained jointly with RL without external QA supervision. Reports substantial gains across model sizes and families with transfer to unseen benchmarks.
+
+### LGMem: Lightweight Graph Memory for Long-Term Conversational Agents
+- **arXiv**: 2612.48131 ([link](https://arxiv.org/abs/2612.48131))
+- **Date**: 2026-12-30
+- **Category**: Optimization
+- **Summary**: Builds graph memory via lightweight entity and keyword extraction with no LLM calls, plus reflection-guided iterative retrieval. Improves LongMemEval-S QA by 2.5% relative while cutting memory construction and access tokens by 97.95%, and gains 8.4-13.3% on BEAM with 28.2-84.5% fewer tokens (ICLR 2027).
+
+### Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts
+- **arXiv**: 2612.48925 ([link](https://arxiv.org/abs/2612.48925))
+- **Date**: 2026-12-30
+- **Category**: Optimization
+- **Summary**: Formulates memory retention as admit/evict decisions under a fixed budget and proposes SAVOR, a slate-aware policy scoring all B+1 possible removals, trained with one-step hindsight supervision. Closes 37.8-59.4% of the random-to-oracle gap on LoCoMo, PersonaMem-v2, and PerLTQA while deciding in 8-12 ms on CPU.
+
+### Decision instability beyond retrieval metrics in consolidated agent memory
+- **arXiv**: 2612.49782 ([link](https://arxiv.org/abs/2612.49782))
+- **Date**: 2026-12-31
+- **Category**: Optimization
+- **Summary**: Shows that memory consolidation can leave retrieval success (Hit@3 87.06%) and accuracy nearly unchanged while still changing individual downstream decisions, with cross-condition disagreement 5.24 points above same-memory disagreement. Argues consolidation strategies must be evaluated at the decision level.
+
+### LaMR: Latent Memory for Long-Horizon Recommendation Agents
+- **arXiv**: 2612.50101 ([link](https://arxiv.org/abs/2612.50101))
+- **Date**: 2026-12-31
+- **Category**: Optimization
+- **Summary**: Keeps each user's agent memory as a fixed-size LLM-side hidden state written, updated, and read without text decoding, using a semantic-collaborative codebook and recurrent updates. Reports up to 2.4x higher HitRate@1 at up to 1,247x lower steady-state serving cost than text-memory agents on three InstructRec benchmarks.
+
+### What Aggregate Accuracy Hides in Multimodal Agent Memory
+- **arXiv**: 2612.50504 ([link](https://arxiv.org/abs/2612.50504))
+- **Date**: 2026-12-31
+- **Category**: Optimization
+- **Summary**: Introduces MM-MemAudit, an intervention framework varying cutoffs, budgets, and image loads across 11 memory systems and four benchmarks. Retrieving images only when text-only answers abstain beats text-only and always-image retrieval by 2.8 and 1.7 points, and 69-83% of errors persist even with ground-truth state histories.
+
+### COAT: Co-Optimizing Agent Trajectory Retrieval
+- **arXiv**: 2612.50514 ([link](https://arxiv.org/abs/2612.50514))
+- **Date**: 2026-12-31
+- **Category**: Optimization
+- **Summary**: A multi-objective optimizer that jointly searches query plans and configurations for retrieving past agent trajectories across vector, graph, and relational stores via Gaussian-process search, reusing exploration history at runtime. Reaches 1.37-5.09x the quality of a no-memory agent with up to 64.2% fewer tokens and 60.3% lower latency than six experience-memory baselines.
+
+### SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents
+- **arXiv**: 2612.51000 ([link](https://arxiv.org/abs/2612.51000))
+- **Date**: 2026-12-31
+- **Category**: Optimization
+- **Summary**: A long-term agent memory that binds each unit's text and native media (image, audio, video) in a first-level hyperedge and nests units into episode hyperedges, consolidating repeats without deletion and without extra LLM calls. Achieves the best average on nine text, multimodal, and omni-modal benchmarks against 13 memory baselines, by 9.5 points over the strongest.
